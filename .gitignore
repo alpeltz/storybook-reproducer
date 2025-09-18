@@ -1,0 +1,11 @@
+.DS_Store
+.pnp.*
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+coverage
+lerna-debug.log
+node_modules
+yarn-error.log

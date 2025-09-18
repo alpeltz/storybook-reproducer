@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    // removes all the paths we were using for type checking during dev. The paths
+    // interefered with how tscShell was building the types in the dist.
+    "paths": {}
+  },
+  "include": ["src/**/*.ts", "src/**/*.vue"],
+  "exclude": ["src/**/stories/**", "src/**/*.test.ts"]
+}

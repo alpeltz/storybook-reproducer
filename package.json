@@ -1,0 +1,27 @@
+{
+  "name": "@apeltz/storybook-reproducer",
+  "private": true,
+  "workspaces": [
+    "packages/**"
+  ],
+  "engines": {
+    "node": "^22.17.1"
+  },
+  "scripts": {
+    "build": "yarn workspaces foreach -Av --topological-dev run build",
+    "lint": "yarn workspaces foreach -Av --topological-dev  run lint",
+    "lint:fix": "yarn workspaces foreach -Av --topological-dev  run lint:fix",
+    "test": "yarn workspaces foreach -Av --topological-dev  run test",
+    "test:e2e": "yarn workspaces foreach -Av --topological-dev  run test:e2e",
+    "test:e2e:ci": "yarn workspaces foreach -Av --topological-dev  run test:e2e:ci",
+    "typecheck": "yarn workspaces foreach -Av --topological-dev  run typecheck"
+  },
+  "devDependencies": {
+    "lerna": "^8.2.3"
+  },
+  "resolutions": {
+    "vite": "7.0.6",
+    "storybook": "9.1.1"
+  },
+  "packageManager": "yarn@4.9.3"
+}

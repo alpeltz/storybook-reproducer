@@ -1,0 +1,37 @@
+{
+  "name": "@apeltz/exported",
+  "version": "0.0.0-uses-semantic-release.1",
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "module": "./dist/index.js",
+  "exports": {
+    "types": "./dist/index.d.ts",
+    "default": "./dist/index.js"
+  },
+  "sideEffects": [
+    "./dist/*.css",
+    "./dist/index.*"
+  ],
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && vue-tsc --noEmit && vite build"
+  },
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  },
+  "devDependencies": {
+    "path": "^0.12.7",
+    "rollup-plugin-node-externals": "^8.1.0",
+    "storybook": "^9.0.6",
+    "typescript": "^5.7.2",
+    "vite": "^7.0.0",
+    "vue": "^3.5.12",
+    "vue-tsc": "^3.0.6"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "UNLICENSED"
+}

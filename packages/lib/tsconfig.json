@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
+    "outDir": "dist",
+    "esModuleInterop": true,
+    "declaration": true,
+    "sourceMap": true,
+    "strict": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "target": "ES2024",
+    "jsx": "preserve",
+    "jsxFactory": "h",
+    "lib": ["ES2023", "DOM"],
+    "skipLibCheck": true
+  },
+  "include": [
+    "src/lib/index.ts",
+    "src/lib/**/*.ts",
+    "src/lib/**/*.vue",
+    ".storybook/**/*.ts"
+  ],
+  "vueCompilerOptions": {
+    "htmlAttributes": []
+  }
+}
